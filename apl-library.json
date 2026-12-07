@@ -1,0 +1,20 @@
+{
+  "name": "auto_typing_final",
+  "package": "auto-typing-final",
+  "version": "1.0.0",
+  "title": "مكتبة auto_typing_final — مكتبة auto_typing_final للغة APL للغة APL",
+  "description": "مكتبة auto_typing_final للغة APL. كلمات عربية للغة APL تلف حزمة auto_typing_final.",
+  "entry": "auto_typing_final_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "auto-typing-final"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "auto_typing_final"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-auto_typing_final"
+}
